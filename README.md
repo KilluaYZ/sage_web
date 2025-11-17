@@ -51,9 +51,9 @@ uv run python app.py
 uv run flask run
 ```
 
-应用将在 `http://localhost:5000` 启动。
+应用将在 `http://localhost:5005` 启动。
 
-打开浏览器访问 `http://localhost:5000` 即可使用。
+打开浏览器访问 `http://localhost:5005` 即可使用。
 
 ## 使用说明
 
